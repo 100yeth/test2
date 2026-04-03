@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 const footerLinks = {
   Content: ["Articles", "Issues", "Reports", "Archive"],
   Company: ["About", "Team", "Careers", "Press Kit"],
